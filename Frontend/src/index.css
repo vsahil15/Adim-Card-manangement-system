@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+.navbox{
+    display: inline-flex;
+    width: 100%;
+}
+#logo{
+    width:22rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+
+
+}
+
+#logo a{
+   margin:0;
+   font-size: 6rem;
+   color:#3818a289;
+}
+
+.searchbox{
+
+ width:50%;
+ display:flex;
+ justify-content: center;
+ align-items: center;
+}
+#search_id{
+    width: 80%;
+    height:30%;
+     border-radius: 25px;
+}
+#search_icon{
+    margin-left: 1rem;
+    font-size: 4ch;
+}
+
+.profile_tap{
+   
+    width: 12%;
+    position: relative;
+    display:inline;
+    cursor: pointer;
+    margin-left: 2rem;
+}
+
+.profile_trigger{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 0;
+
+}
+
+.profile_menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+   
+    z-index: 10;
+}
+
+.profile_tap:hover .profile_menu,
+.profile_tap:focus-within .profile_menu{
+    display: flex;
+    flex-direction: column;
+    background-color:#F4CEFF;
+}
+#profile_logo{
+    font-size: 2rem;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border: 1px solid black;
+    padding:0.8rem;
+    border-radius: 25px;
+}
+.buttons{
+    padding: 0.5rem 1rem;
+    display:flex;
+    justify-content: center;        
+}
+
+.buttons a,
+.buttons p{
+    color: rgb(34, 39, 25);
+    text-decoration: none;
+    margin: 0;
+}
+#profile_logo:hover{
+    background-color: rgba(207, 10, 204, 0.942);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+
+}
+#card_icon{
+    width:8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#card_icon a{
+    font-size: 2rem;
+     border: 1px solid black;
+    padding:0.8rem;
+    border-radius: 25px;
+    text-decoration: none;
+    color: black;
+}
+#card_icon a:hover{
+    background-color: rgba(207, 10, 204, 0.942);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+
+}
